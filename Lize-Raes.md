@@ -1,5 +1,9 @@
+# Introduction
 * Civil engineer, manages the Covid19-model for Belgium.
 * Analyzing data for the Belgian Crisis Cell to monitor outcomes of government control measures.
+
+# Model info
+Some info can be found [here](https://drive.google.com/file/d/1zVupKFlMfgZfsH6MKk2p0trZ4Cu2wzx0/view?usp=sharing).
 
 Sources:
 * [Tweet from Genedata](https://twitter.com/Genedata/status/1242501639300358146).
