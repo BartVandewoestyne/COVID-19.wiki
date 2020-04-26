@@ -1,5 +1,5 @@
-* Civil engineer, manages the Covid19-model for Belgium)
-* Analyzing data for the Belgian Crisis Cell to monitor outcomes of government control measures.  See 
+* Civil engineer, manages the Covid19-model for Belgium.
+* Analyzing data for the Belgian Crisis Cell to monitor outcomes of government control measures.
 
 Sources:
 * [Tweet from Genedata](https://twitter.com/Genedata/status/1242501639300358146).
