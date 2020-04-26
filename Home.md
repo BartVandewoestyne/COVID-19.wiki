@@ -1,7 +1,7 @@
 # Welcome to my COVID-19 wiki!
 
 # Research teams
-## Simulation Models of Infectious Diseases ([SIMID](http://www.simid.be/))
+## Simulation Models of Infectious Diseases ([SIMID](SIMID))
 
 ## Corona-consortium (Flanders)
 Consisting of:
