@@ -6,3 +6,6 @@ Consisting of:
 * Hens, Niel (UHasselt, UAntwerpen)
 * Nopens, Ingmar (UGent)
 Information flows via Niel Hens to the government and the virologists.
+
+# Sources
+* [Vlaamse topwetenschappers vormen samen corona-consortium](https://www.tijd.be/politiek-economie/belgie/algemeen/vlaamse-topwetenschappers-vormen-samen-corona-consortium/10222959.html)
