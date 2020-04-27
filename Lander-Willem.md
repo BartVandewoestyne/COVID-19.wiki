@@ -1,0 +1,2 @@
+* Connected to Niel Hens.
+* "[...] Willem kan door de afspraken met de overheid geen blik geven op de pot met toverdrank.[...]" (see https://www.tijd.be/politiek-economie/belgie/federaal/vlaamse-whizzkids-en-een-supercomputer-moeten-ons-door-coronastorm-loodsen/10222364.html)
