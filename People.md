@@ -1,7 +1,7 @@
 # People
 * [Brt](https://twitter.com/visjevangen)
 * [Devleesschauwer, Brecht](https://twitter.com/brechtdv)
-* [Deforche, Koen](Koen Deforche)
+* [Deforche, Koen](Koen-Deforche)
 * [Raes, Lize](https://twitter.com/LizeRaes)
 
 # Sources:
