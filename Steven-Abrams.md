@@ -1,0 +1,1 @@
+* "Abrams werkt rond de factor leeftijd. Hij voorspelt hoe het virus zich verspreidt onder kleuters en kinderen bij de heropening van de scholen. Het virus maakt kinderen amper ziek, leren studies. Belangrijk is welke impact de besmetting van kinderen heeft op de verspreiding onder leerkrachten en ouders."
