@@ -4,6 +4,7 @@
 * [Brt](https://twitter.com/visjevangen)
 * [Devleesschauwer, Brecht](Brecht-Devleesschauwer)
 * [Deforche, Koen](Koen-Deforche)
+* [Gilbert, Marius](Marius-Gilbert)
 * [Nopens, Ingmar](Ingmar-Nopens)
 * [Raes, Lize](Lize-Raes)
 * [Vandewalle, Nicolas](Nicolas-Vandewalle)
