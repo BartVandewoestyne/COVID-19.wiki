@@ -4,3 +4,5 @@
 ## Simulation Models of Infectious Diseases ([SIMID](SIMID))
 ## [Corona consortium](Corona-consotrium) (Flanders)
 ## Corona consortium (Wallonia)
+
+# [People](People)
