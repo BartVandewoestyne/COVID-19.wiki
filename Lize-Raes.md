@@ -4,6 +4,7 @@
 
 # Model info
 Some info can be found [here](https://drive.google.com/file/d/1zVupKFlMfgZfsH6MKk2p0trZ4Cu2wzx0/view?usp=sharing).
+However, note that in this [tweet](https://twitter.com/LizeRaes/status/1255192913430097922?s=20), Lize mentions that here model is no longer sufficient.
 
 Sources:
 * [Tweet from Genedata](https://twitter.com/Genedata/status/1242501639300358146).
