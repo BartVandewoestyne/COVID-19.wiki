@@ -2,6 +2,7 @@
 * [Brt](https://twitter.com/visjevangen)
 * [Devleesschauwer, Brecht](https://twitter.com/brechtdv)
 * [Deforche, Koen](Koen-Deforche)
+* [Nopens, Ingmar](Ingmar-Nopens)
 * [Raes, Lize](https://twitter.com/LizeRaes)
 * [Vandewalle, Nicolas](Nicolas-Vandewalle)
 
