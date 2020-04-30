@@ -5,6 +5,7 @@
 * [Devleesschauwer, Brecht](Brecht-Devleesschauwer)
 * [Deforche, Koen](Koen-Deforche)
 * [Gilbert, Marius](Marius-Gilbert)
+* [Hens, Niels](Niel-Hens)
 * [Nopens, Ingmar](Ingmar-Nopens)
 * [Raes, Lize](Lize-Raes)
 * [Vandewalle, Nicolas](Nicolas-Vandewalle)
