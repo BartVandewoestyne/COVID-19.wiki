@@ -1,4 +1,5 @@
 # People
+* [Baetens, Jan](Jan-Baetens)
 * [Brt](https://twitter.com/visjevangen)
 * [Devleesschauwer, Brecht](https://twitter.com/brechtdv)
 * [Deforche, Koen](Koen-Deforche)
