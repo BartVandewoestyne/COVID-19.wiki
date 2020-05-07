@@ -12,4 +12,5 @@ Sources:
 * [Experten maken blauwdruk voor een exitstrategie](https://www.tijd.be/opinie/algemeen/experten-maken-blauwdruk-voor-een-exitstrategie/10221592.html)
 
 # Media articles
-* [De ingenieur die de regering nog vóór de lockdown met de neus op de cijfers drukte](https://www.nieuwsblad.be/cnt/dmf20200506_04947496)
+* [De ingenieur die de regering nog vóór de lockdown met de neus op de cijfers drukte](https://www.nieuwsblad.be/cnt/dmf20200506_04947496) (May 6th, 2020)
+* [Wiskundig model bewijst: te snelle afbouw van lockdown leidt tot grote sterfte](https://www.demorgen.be/cs-bf940c58) (April 17th, 2020)
