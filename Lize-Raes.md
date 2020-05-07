@@ -9,3 +9,6 @@ However, note that in this [tweet](https://twitter.com/LizeRaes/status/125519291
 Sources:
 * [Tweet from Genedata](https://twitter.com/Genedata/status/1242501639300358146).
 * [Experten maken blauwdruk voor een exitstrategie](https://www.tijd.be/opinie/algemeen/experten-maken-blauwdruk-voor-een-exitstrategie/10221592.html)
+
+# Media articles
+* [De ingenieur die de regering nog vóór de lockdown met de neus op de cijfers drukte](https://www.nieuwsblad.be/cnt/dmf20200506_04947496)
