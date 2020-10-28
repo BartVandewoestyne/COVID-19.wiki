@@ -21,6 +21,7 @@ Zowat het belangrijkste in deze ganse corona-situatie zijn 'de cijfers'.  Belang
 * Marc Van Ranst, Erika Vlieghe
 * Eerste vs tweede golf en testcapaciteit
 * Positiviteitsratio
+* Modellen
 * Aantal positieve testen: hoeveel daarvan asymptomatisch, milde symptomen, sterke symptomen, overlijdens?
 ## Politici
 
