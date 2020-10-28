@@ -5,7 +5,7 @@ Mensen noemen me wel eens rechts, egoïstisch, egocentrisch, narcistisch,... noe
 
 # De cijfers en hun interpretatie
 Zowat het belangrijkste in deze ganse corona-situatie zijn 'de cijfers'.  Belangrijk bij cijfers zijn correcte duiding en interpretatie.  En laat dat nu net vaak mankeren.  Vandaar dat ik toch enkele bedenkingen wil maken.  Verduidelijkingen die we niet vaak horen in de media, of zaken waar mensen vaak gewoon niet aan denken of geen rekening mee houden als ze de verschillende grafieken bekijken.
-* Aantal positieve testen
+* Aantal [positieve gevallen](https://datastudio.google.com/embed/u/0/reporting/c14a5cfc-cab7-4812-848c-0369173148ab/page/tpRKB): vaak gebruikt men deze parameter om de eerste golf te vergelijken met de huidige situatie.  Uiteraard gaat die vergelijking niet op, want het [aantal testen](https://datastudio.google.com/embed/u/0/reporting/c14a5cfc-cab7-4812-848c-0369173148ab/page/cUWaB), alsook wie men beslist te testen, alsook de [teststrategie](https://vrtnws.be/p.11Y31QNqG) veranderen nogal eens.  De eerste golf met nu vergelijken, is appelen met peren vergelijken.
 * Aantal ziekenhuisopnames (+ aantal IC-opnames + aantal aan beademing)
 * Aantal doden
 * Aantal ziekenhuizen en hun bedden  
