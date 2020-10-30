@@ -24,15 +24,21 @@ Zowat het belangrijkste in deze ganse corona-situatie zijn 'de cijfers'.  Belang
 * Aantal positieve testen: hoeveel daarvan asymptomatisch, milde symptomen, sterke symptomen, overlijdens?
 ## Politici
 
+# 'De zorg'
+
 # Ad-hoc en weinig onderbouwde maatregelen
 Veel maatregelen zijn ad-hoc en weinig onderbouwd.  Een maatregel is pas effectief als **duidelijk** kan aangetoond worden dat na de invoering ervan, de cijfers (besmettingen, ziekenhuisopnames, doden,...) dalen.  Van geen enkele maatregel zag ik dit bewijs reeds.  Wat ik wel zie is virologen en experten die altijd een makkelijke verklaring hebben voor 'de cijfers': wanneer de curves zakken is het omwille van de maatregelen, en stijgen ze, dan is het omdat we te weinig maatregelen invoerden of niet flink genoeg de maatregelen opvolgden.  Een viroloog heeft dus altijd gelijk, zoals ook prof. Lieven Annemans het stelt in zijn [tweet](https://twitter.com/LievenAnnemans/status/1314084926719918080?s=20)...
 
 ## Mondmaskers
 Dat er rond mondmaskers al veel gezegd is, staat buiten kijf.  Sommige experten vinden ze nuttig, anderen niet.  Zelf wacht ik nog steeds op het ontegensprekelijke wetenschappelijke bewijs dat mondmaskers nuttig zijn.  Gezien de controverse rond deze topic, denk ik dat het duidelijk is: we weten het allemaal niet zo goed, en alles rond mondmaskers is pure natte vingerwerk en weinig onderbouwd.  Wanneer ik lees dat men [in Frankrijk intussen scholieren vanaf 6 jaar verplicht om een mondmasker te dragen op school](https://www.ouest-france.fr/sante/masques-de-protection/covid-19-des-masques-des-6-ans-a-l-ecole-la-question-sera-tranchee-ce-soir-declare-blanquer-7033405), stel ik mij daar grote vragen bij.  Draait de wereld door!?  De angst zit er zelfs zo goed ingebakken dat ik mensen die alleen in de auto zitten of met de fiets aan het rijden zijn een mondmasker zie dragen.  Hallo!?  Best grappig allemaal, maar het illustreert wel het angstklimaat dat onder de bevolking wordt gecreëerd.
+
 ## Bankzitten
 Hoeveel vertrouwen moet men hebben in een regering die beslist dat we niet meer op bankjes mogen zitten?  Zie bijvoorbeeld [hier](https://www.nieuwsblad.be/cnt/dmf20200604_04980770), [hier](https://hetostendsnieuws.be/politie-oostende/koppel-dat-boete-kreeg-om-even-op-bankje-te-zitten-in-t-bosje-doet-hun-verhaal/) en [hier](https://www.hln.be/oostende/willy-60-en-marghareta-64-krijgen-500-euro-boete-omdat-ze-uitrusten-op-bankje-tijdens-fietstocht-ik-ga-nog-liever-in-de-cel-zitten-dan-te-betalen~ac90f353/).
+
 ## Gesloten speelpleinen
 Kinderen werden verboden om nog samen op een speelplein te spelen.  Wie dat normaal vindt, die is niet normaal.
+
+## Sluiting van scholen.
 
 # Vercriminalisering en belachelijke boetes
 
