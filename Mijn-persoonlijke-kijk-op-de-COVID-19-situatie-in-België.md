@@ -39,11 +39,11 @@ Kinderen werden verboden om nog samen op een speelplein te spelen.  Wie dat norm
 Het valt me op hoe mensen die kritisch staan tegenover het corona-beleid, vaak worden 'vercriminaliseerd' en verguisd.  Wie het niet eens is met de maatregelen, is bijna per definitie iemand met een aantal corona-doden op zijn geweten:
 * [Vandenbroucke en Van Ranst kritisch voor professor Jean-Luc Gala: "Deze man is een deel van het probleem" ](https://vrtnws.be/p.oLBPq891O)
 * [Gerommel binnen expertengroep leidt tot openlijke twist tussen Lieven Annemans en Marc Van Ranst](https://www.knack.be/nieuws/belgie/gerommel-binnen-expertengroep-leidt-tot-openlijke-twist-tussen-lieven-annemans-en-marc-van-ranst/article-news-1642945.html)
-* [Ouders mogen geen babbeltje meer slaan aan de schoolpoort.](https://vrtnws.be/p.11XXX4pOJ)
 
 Het stemt me triest dat we in dergelijk klimaat terechtgekomen zijn.  Evenzozeer stemt het me triest dat de handhaving van maatregelen tegenwoordig belachelijke vormen aanneemt:
 * [Oude vrouwtjes krijgen boetes omdat ze aan het samenscholen zijn](https://www.knack.be/nieuws/belgie/knack-lezer-betaalt-coronaboete-van-vrouw-met-klein-pensioen-ik-krijg-daar-kiekenvlees-van/article-normal-1657705.html)
 * [Vijf studenten krijgen samen 1250 EUR boete omdat ze samen een broodje eten](https://www.hln.be/kortrijk/vijf-studenten-krijgen-in-totaal-1-250-euro-coronaboete-omdat-ze-samen-broodje-eten-geldklopperij-er-los-over~adc8f366/)
+* [Ouders mogen geen babbeltje meer slaan aan de schoolpoort.](https://vrtnws.be/p.11XXX4pOJ)
 * ...
 
 Hoef ik nog door te gaan?
