@@ -26,7 +26,11 @@ Zowat het belangrijkste in deze ganse corona-situatie zijn 'de cijfers'.  Belang
 
 # Ad-hoc en weinig onderbouwde maatregelen
 ## Mondmaskers
-## Bankjes
+Dat er rond mondmaskers al veel gezegd is, staat buiten kijf.  Sommige experten vinden ze nuttig, anderen niet.  Zelf wacht ik nog steeds op het ontegensprekelijke wetenschappelijke bewijs dat mondmaskers nuttig zijn.  Gezien de controverse rond deze topic, denk ik dat het duidelijk is: we weten het allemaal niet zo goed, en alles rond mondmaskers is pure natte vingerwerk en weinig onderbouwd.  Wanneer ik lees dat men [in Frankrijk intussen scholieren vanaf 6 jaar verplicht om een mondmasker te dragen op school](https://www.ouest-france.fr/sante/masques-de-protection/covid-19-des-masques-des-6-ans-a-l-ecole-la-question-sera-tranchee-ce-soir-declare-blanquer-7033405), stel ik mij daar grote vragen bij.  Draait de wereld door!?  De angst zit er zelfs zo goed ingebakken dat ik mensen die alleen in de auto zitten of met de fiets aan het rijden zijn een mondmasker zie dragen.  Hallo!?  Best grappig allemaal, maar het illustreert wel het angstklimaat dat onder de bevolking wordt gecreëerd.
+## Bankzitten
+Hoeveel vertrouwen moet men hebben in een regering die beslist dat we niet meer op bankjes mogen zitten?  Zie bijvoorbeeld [hier](https://www.nieuwsblad.be/cnt/dmf20200604_04980770), [hier](https://hetostendsnieuws.be/politie-oostende/koppel-dat-boete-kreeg-om-even-op-bankje-te-zitten-in-t-bosje-doet-hun-verhaal/) en [hier](https://www.hln.be/oostende/willy-60-en-marghareta-64-krijgen-500-euro-boete-omdat-ze-uitrusten-op-bankje-tijdens-fietstocht-ik-ga-nog-liever-in-de-cel-zitten-dan-te-betalen~ac90f353/).
+## Gesloten speelpleinen
+Kinderen werden verboden om nog samen op een speelplein te spelen.  Wie dat normaal vindt, die is niet normaal.
 ## Vercriminalisering en belachelijke boetes
 
 # Heiligt het doel de middelen?
@@ -35,8 +39,8 @@ Zowat het belangrijkste in deze ganse corona-situatie zijn 'de cijfers'.  Belang
 
 # Maatregelen 2.0
 ## Normaal doen
-Wat dus niet?
-* mondmaskerverplichting
+Wat hoeven we dus vooral niet te doen (omdat het nut nergens ontegensprekelijk bewezen is)?
+* mondmaskers gaan verplichten verplichten
 * avondklok
 * onderwijs sluiten
 * vrijetijdsbesteding lam leggen
@@ -44,10 +48,10 @@ Wat dus niet?
 * quarantaine
 * ...
 
-Wat wel?
-* Objectieve cijferinformatie met voldoende uitleg en duiding
-* Sensibilisering
-* Laat mensen voor zichzelf kiezen (cfr. zich in het verkeer wagen of niet)
-* Veel selectiever zijn in opnames ziekenhuis en doorverwijzing naar IC
-* Anticipeer!  Focus verleggen van zinloze maatregelen naar het eventueel bijcreëren van extra capaciteit indien nodig (leegstaande gebouwen, materiaal, personeel,...)
-* Aanvaarden dat mensen nu eenmaal sterven!
+Wat kunnen we wél doen?
+* **Sensibiliseren**: informeer de bevolking over de mogelijke gevaren en wat ze kunnen doen om die gevaren te ontwijken.  Dat doen we eigenlijk al, en dat is goed.
+* Laat mensen **zélf kiezen** of ze bepaalde acties willen ondernemen, zoals daar zijn: mondmaskers dragen, zichzelf afzonderen/isoleren of in quarantaine gaan, vrijetijdsbesteding voor zichzelf en de kinderen on hold zetten, ...  Belangrijk bij deze maatregel is dat mensen dus ZELF de keuze hebben en hen niets *verplicht* wordt.  Vergelijk het wat met het verkeer: mensen die zich niet comfortabel voelen in het (potentieel gevaarlijke en dodende) verkeer, kunnen er zélf voor kiezen om zich niet met hun wagen in dat verkeer te bewegen.
+* **Objectieve cijferinformatie** geven, met voldoende **duiding en uitleg** en **zonder paniek- en angstzaaierij**.  De persconferenties en bulletins van Sciensano voldoen hier grotendeels aan.  Sommige experten en vooral ook de media, schieten hier echter heel erg tekort.  Het cijfermateriaal wordt maar al te vaak misbruikt om angst en paniek te zaaien.  Men mag als expert en journalist gerust wijzen op de ernst van de situatie, maar moet ook durven wijzen op situaties en cijfers die eigenlijk geruststellend zijn.  Dat gebeurt heel soms, maar veel te weinig.
+* **Selectiever zijn** in wie opgenomen wordt in welk ziekenhuis en in wanneer iemand doorverwezen wordt naar intensive care.  Patiënten ook **niet langer dan nodig** in intensive care of in het ziekenhuis opgenomen laten.  Als er geen tijd is voor bepampering, doe het dan ook niet.
+* **Verleg de focus** van het invoeren van zinloze maatregelen naar **anticipatie en adaptatie** aan de situatie.  Steek veel meer energie in het op voorhand plannen van hoe eventuele extra capaciteit kan bijgecreëerd worden indien dat nodig zou blijken (leegstaande gebouwen, extra bedden en materiaal, personeel,...).  Omdat personeel vaak de bottle-neck blijkte te zijn: zet vroeg genoeg in op **opleiding, aanwerving en omscholing**.
+* **Aanvaard dat mensen sterven!**  De grootste groep die in België sterft aan COVID-19 zijn de 85 plussers.  Mensen die al een rijkelijk leven hebben kunnen leiden.  Ik vraag me af of zij liever sterven in hun vertrouwde thuis of woonzorgcentrum, omringd door vrienden en familie, dan wel na een aantal weken nodeloze strijd, alleen op intensive care en met allerlei buisjes en tubetjes in hun lijf.  Aanvaarden dat mensen sterven kan een controversiële gedachte lijken, maar geef ouderen alsjeblieft zelf het recht om te beslissen over hun laatste dagen, en ga niet als een freak der wetenschap per sé het leven van deze mensen onnodig rekken op een mensonwaardige manier.
