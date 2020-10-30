@@ -33,7 +33,8 @@ Dat er rond mondmaskers al veel gezegd is, staat buiten kijf.  Sommige experten 
 Hoeveel vertrouwen moet men hebben in een regering die beslist dat we niet meer op bankjes mogen zitten?  Zie bijvoorbeeld [hier](https://www.nieuwsblad.be/cnt/dmf20200604_04980770), [hier](https://hetostendsnieuws.be/politie-oostende/koppel-dat-boete-kreeg-om-even-op-bankje-te-zitten-in-t-bosje-doet-hun-verhaal/) en [hier](https://www.hln.be/oostende/willy-60-en-marghareta-64-krijgen-500-euro-boete-omdat-ze-uitrusten-op-bankje-tijdens-fietstocht-ik-ga-nog-liever-in-de-cel-zitten-dan-te-betalen~ac90f353/).
 ## Gesloten speelpleinen
 Kinderen werden verboden om nog samen op een speelplein te spelen.  Wie dat normaal vindt, die is niet normaal.
-## Vercriminalisering en belachelijke boetes
+
+# Vercriminalisering en belachelijke boetes
 
 # Heiligt het doel de middelen?
 * Wie proberen we hier eigenlijk te redden?
