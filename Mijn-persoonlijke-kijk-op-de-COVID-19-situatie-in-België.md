@@ -18,12 +18,16 @@ Zowat het belangrijkste in deze ganse corona-situatie zijn 'de cijfers'.  Belang
 # Een klimaat van angst
 ## Media
 ## Virologen en experten
-* Marc Van Ranst, Erika Vlieghe
+* De [Twitter account van Marc Van Ranst](https://twitter.com/vanranstmarc?s=20) staat vol onheilspellende en angstzaaiende tweets.
+* Volgens [Erika Vlieghe](https://www.vrt.be/vrtnws/nl/zoek/?query=Erika%2520Vlieghe) staat het huis in brand.
+* Topdokter Elisabeth De Waele (UZ Brussel) noemt het de [Derde Wereldoorlog](https://www.hln.be/binnenland/live-topdokter-elisabeth-de-waele-uz-brussel-dit-is-de-derde-wereldoorlog-brits-premier-boris-johnson-kondigt-lockdown-af~a0555452/).
 * Eerste vs tweede golf en testcapaciteit
 * Positiviteitsratio
 * Modellen
 * Aantal positieve testen: hoeveel daarvan asymptomatisch, milde symptomen, sterke symptomen, overlijdens?
 ## Politici
+* Cathy Berx
+* Frank Vandenbroucke
 
 # 'De zorg'
 
