@@ -63,6 +63,7 @@ Hoef ik nog door te gaan?
 # Heiligt het doel de middelen?
 * Wie proberen we hier eigenlijk te redden?
 * Wat is de prijs die we daarvoor betalen?
+* Zie bijvoorbeeld ook het artikel [Hoogleraar Ira Helsloot kraakt coronabeleid: ‘Tbc kon ook iedereen krijgen. Toch ging de samenleving door’](https://www.topics.nl/hoogleraar-ira-helsloot-kraakt-coronabeleid-tbc-kon-ook-iedereen-krijgen-toch-ging-de-samenleving-door-a15211143vk/8aa80cf6c658b49b8ac84332e1b1b703646396d12efff66a738c3b37519ff712/?referrerUserId=edfe1195da2f40e9aa3ea4556e33e8cc&context=zoek/?query=Helsloot)
 
 # Maatregelen 2.0
 ## Normaal doen
