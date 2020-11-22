@@ -28,6 +28,7 @@ Zowat het belangrijkste in deze ganse corona-situatie zijn 'de cijfers'.  Belang
 ## Politici
 * Cathy Berx
 * Frank Vandenbroucke
+* ...
 
 # 'De zorg'
 
@@ -68,8 +69,10 @@ Hoef ik nog door te gaan?
 Wat hoeven we dus vooral niet te doen (omdat het nut nergens ontegensprekelijk bewezen is)?
 * mondmaskers gaan verplichten verplichten
 * avondklok
-* onderwijs sluiten
-* vrijetijdsbesteding lam leggen
+* onderwijs sluiten  
+  [Kinderrechtencommissaris waarschuwt: "Scholen opnieuw sluiten is geen optie"](https://vrtnws.be/p.dLmMOxb7Y)
+* vrijetijdsbesteding lam leggen  
+  [Blijf op sport inzetten!](https://www.vlaamsesportfederatie.be/nieuws/blijf-op-sport-inzetten)
 * gedeeltelijke of volledige lockdowns
 * quarantaine
 * ...
@@ -81,3 +84,5 @@ Wat kunnen we wél doen?
 * **Selectiever zijn** in wie opgenomen wordt in welk ziekenhuis en in wanneer iemand doorverwezen wordt naar intensive care.  Patiënten ook **niet langer dan nodig** in intensive care of in het ziekenhuis opgenomen laten.  Als er geen tijd is voor bepampering, doe het dan ook niet.
 * **Verleg de focus** van het invoeren van zinloze maatregelen naar **anticipatie en adaptatie** aan de situatie.  Steek veel meer energie in het op voorhand plannen van hoe eventuele extra capaciteit kan bijgecreëerd worden indien dat nodig zou blijken (leegstaande gebouwen, extra bedden en materiaal, transport van patiënten naar weinig bezette ziekenhuizen, personeel,...).  Omdat personeel vaak de bottle-neck blijkte te zijn: zet vroeg genoeg in op **opleiding, aanwerving en omscholing**.
 * **Aanvaard dat mensen sterven!**  De grootste groep die in België sterft aan COVID-19 zijn de 85 plussers.  Mensen die al een rijkelijk leven hebben kunnen leiden.  Ik vraag me af of zij liever sterven in hun vertrouwde thuis of woonzorgcentrum, omringd door vrienden en familie, dan wel na een aantal weken nodeloze strijd, alleen op intensive care en met allerlei buisjes en tubetjes in hun lijf.  Aanvaarden dat mensen sterven kan een controversiële gedachte lijken, maar geef ouderen alsjeblieft zelf het recht om te beslissen over hun laatste dagen, en ga niet als een freak der wetenschap per sé het leven van deze mensen onnodig rekken op een mensonwaardige manier.
+
+Lieven Annemans (ex-Celeval) doet ook nog een aantal suggesties in zijn [Facebook post](https://www.facebook.com/lieven.annemans/posts/1830033497137081).  Met de meeste daarvan ben ik het eens.
