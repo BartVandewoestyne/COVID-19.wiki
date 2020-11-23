@@ -65,6 +65,13 @@ Hoef ik nog door te gaan?
 * Wat is de prijs die we daarvoor betalen?
 * Zie bijvoorbeeld ook het artikel [Hoogleraar Ira Helsloot kraakt coronabeleid: ‘Tbc kon ook iedereen krijgen. Toch ging de samenleving door’](https://www.topics.nl/hoogleraar-ira-helsloot-kraakt-coronabeleid-tbc-kon-ook-iedereen-krijgen-toch-ging-de-samenleving-door-a15211143vk/8aa80cf6c658b49b8ac84332e1b1b703646396d12efff66a738c3b37519ff712/?referrerUserId=edfe1195da2f40e9aa3ea4556e33e8cc&context=zoek/?query=Helsloot)
 
+# Gelijkaardige opinies: een bloemlezing
+* [Cambridge virologist: Lockdowns and masks are 'greatest hoax ever'](https://www.wnd.com/2020/11/4871000/)  
+  [Prominent patholoog: lockdowns en mondkapjes “grootste bedrog aller tijden”](https://www.ademvrij.nu/prominent-patholoog-lockdowns-en-mondkapjes-grootste-bedrog-aller-tijden)
+* [Mattias Desmet: ‘Lockdowns zijn een pervertering van de verlichting en de rede’](https://doorbraak.be/mattias-desmet-lockdowns-zijn-een-pervertering-van-de-verlichting-en-de-rede/)
+* [Tast COVID-19 het gezond verstand aan?](https://vrtnws.be/p.GvL7mNRwn)
+* ...
+
 # Maatregelen 2.0
 ## Normaal doen
 Wat hoeven we dus vooral niet te doen (omdat het nut nergens ontegensprekelijk bewezen is)?
