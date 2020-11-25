@@ -70,6 +70,7 @@ Hoef ik nog door te gaan?
   [Prominent patholoog: lockdowns en mondkapjes “grootste bedrog aller tijden”](https://www.ademvrij.nu/prominent-patholoog-lockdowns-en-mondkapjes-grootste-bedrog-aller-tijden)
 * [Mattias Desmet: ‘Lockdowns zijn een pervertering van de verlichting en de rede’](https://doorbraak.be/mattias-desmet-lockdowns-zijn-een-pervertering-van-de-verlichting-en-de-rede/)
 * [Tast COVID-19 het gezond verstand aan?](https://vrtnws.be/p.GvL7mNRwn)
+* [A fiasco in the making? As the coronavirus pandemic takes hold, we are making decisions without reliable data](https://www.statnews.com/2020/03/17/a-fiasco-in-the-making-as-the-coronavirus-pandemic-takes-hold-we-are-making-decisions-without-reliable-data/)
 * ...
 
 # Maatregelen 2.0
