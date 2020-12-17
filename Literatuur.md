@@ -1,0 +1,1 @@
+* [Covid-19 Mortality: A Matter of Vulnerability Among Nations Facing Limited Margins of Adaptation* ](https://doi.org/10.3389/fpubh.2020.604339)
