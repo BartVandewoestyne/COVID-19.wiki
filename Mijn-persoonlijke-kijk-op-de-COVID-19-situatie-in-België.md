@@ -76,7 +76,7 @@ Hoef ik nog door te gaan?
 # Maatregelen 2.0
 ## Normaal doen
 Wat hoeven we dus vooral niet te doen (omdat het nut nergens ontegensprekelijk bewezen is)?
-* mondmaskers gaan verplichten verplichten
+* mondmaskers gaan verplichten
 * avondklok
 * onderwijs sluiten  
   [Kinderrechtencommissaris waarschuwt: "Scholen opnieuw sluiten is geen optie"](https://vrtnws.be/p.dLmMOxb7Y)
