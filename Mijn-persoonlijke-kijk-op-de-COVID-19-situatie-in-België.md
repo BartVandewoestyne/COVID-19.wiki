@@ -82,7 +82,7 @@ Wat hoeven we dus vooral niet te doen (omdat het nut nergens ontegensprekelijk b
   [Kinderrechtencommissaris waarschuwt: "Scholen opnieuw sluiten is geen optie"](https://vrtnws.be/p.dLmMOxb7Y)
 * vrijetijdsbesteding lam leggen  
   [Blijf op sport inzetten!](https://www.vlaamsesportfederatie.be/nieuws/blijf-op-sport-inzetten)
-* gedeeltelijke of volledige lockdowns
+* gedeeltelijke of volledige lockdowns, want die hebben heel wat nadelige gevolgen, zie bvb de wetenschap waarnaar verwezen wordt op [Collateral Global](https://collateralglobal.org/)
 * quarantaine
 * ...
 
